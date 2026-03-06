@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: spring-scheduler-example
+
+my-scheduler:
+  enabled: true
+  initial-delay-seconds: 3
+  fixed-delay-seconds: 5
